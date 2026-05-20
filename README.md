@@ -93,7 +93,7 @@ A lightweight, open-source tool for monitoring running applications with beautif
 
 **1. Clone the repository:**
 ```bash
-git clone https://github.com/Maneesh-Relanto/system-pulse.git
+git clone https://github.com/maneesh-kumar-thakur/system-pulse.git
 cd system-pulse
 ```
 
