@@ -1,0 +1,229 @@
+[
+  {
+    "text": "Maintain a consistent and unified identity across the application.",
+    "files": [
+      "all"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "commit history",
+    "rationale": "Ensure a cohesive user experience.",
+    "severity": "high",
+    "_quality": 0.53,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "Prioritize user experience and simplify UX.",
+    "files": [
+      "all"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "commit history",
+    "rationale": "Improve user engagement and satisfaction.",
+    "severity": "high",
+    "_quality": 0.65,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "The system must support at least 50 different applications.",
+    "files": [
+      "README.md"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "",
+    "rationale": "User demand and market requirements.",
+    "severity": "high",
+    "_quality": 0.83,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "The system must not use any heavy frameworks.",
+    "files": [
+      "README.md"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "",
+    "rationale": "Performance and resource efficiency.",
+    "severity": "medium",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "Generated files are ignored by Git",
+    "files": [
+      "confidential/",
+      ".venv/",
+      "__pycache__/",
+      "static/logo/"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "STRUCTURE.md",
+    "rationale": "To maintain a clean repository",
+    "severity": "high",
+    "_quality": 0.53,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "The application must not use a logo source that is not publicly accessible.",
+    "files": [
+      "app_detector.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "app_detector.py",
+    "rationale": "To ensure the application can be used by a large number of users and to prevent potential security risks.",
+    "severity": "high",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "The thread pool executor must not be shut down while tasks are still running.",
+    "files": [
+      "backend/async_ops.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "backend/async_ops.py",
+    "rationale": "To prevent tasks from being terminated abruptly and losing progress.",
+    "severity": "high",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "Cache keys must be strings.",
+    "files": [
+      "backend/cache.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "backend/cache.py",
+    "rationale": "To ensure cache keys can be properly stored and retrieved.",
+    "severity": "high",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "CPU usage must be normalized to 0-40 points.",
+    "files": [
+      "backend/scoring.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "backend/scoring.py",
+    "rationale": "Ensures consistent scoring across different metrics.",
+    "severity": "medium",
+    "_quality": 0.83,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "Memory usage must be normalized to 0-30 points.",
+    "files": [
+      "backend/scoring.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "backend/scoring.py",
+    "rationale": "Ensures consistent scoring across different metrics.",
+    "severity": "medium",
+    "_quality": 0.83,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "The `init_logos.py` script must be run only once to pre-cache logos.",
+    "files": [
+      "init_logos.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "init_logos.py",
+    "rationale": "Pre-caching logos to improve application startup time.",
+    "severity": "high",
+    "_quality": 0.83,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "Cache computation results for 1 second to avoid redundant collection.",
+    "files": [
+      "main.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "main.py",
+    "rationale": "Prevent unnecessary computation and improve performance.",
+    "severity": "high",
+    "_quality": 0.65,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "Use a cache instance to store and retrieve data.",
+    "files": [
+      "main.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "main.py",
+    "rationale": "Improve performance by reducing redundant computation.",
+    "severity": "high",
+    "_quality": 0.53,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "The script must exit with a non-zero status code if dependencies fail to install",
+    "files": [
+      "quickstart.sh"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "quickstart.sh",
+    "rationale": "This ensures that the script fails early and provides a clear error message",
+    "severity": "high",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "The refresh interval must be a positive integer.",
+    "files": [
+      "static/js/app.js"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "static/js/app.js",
+    "rationale": "Invalid interval values could cause the system to malfunction.",
+    "severity": "high",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:08:59.354379+00:00",
+    "_kind": "constraint"
+  },
+  {
+    "text": "The yellow and red thresholds must be within the valid range.",
+    "files": [
+      "static/js/app.js"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "static/js/app.js",
+    "rationale": "Invalid threshold values could cause the system to display incorrect status.",
+    "severity": "high",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:08:59.354379+00:00",
+    "_kind": "constraint"
+  }
+]

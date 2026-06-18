@@ -1,0 +1,100 @@
+[
+  {
+    "text": "The system prioritizes performance over feature completeness.",
+    "files": [
+      "README.md"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "",
+    "rationale": "Performance is critical for real-time monitoring.",
+    "exchanged": "Feature completeness.",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "tradeoff"
+  },
+  {
+    "text": "The application uses a CDN for logo sources, which may introduce latency.",
+    "files": [
+      "app_detector.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "app_detector.py",
+    "rationale": "To ensure the application can be used by a large number of users and to prevent potential security risks.",
+    "exchanged": "Reliability and high-quality logo sources for potential latency.",
+    "_quality": 0.83,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "tradeoff"
+  },
+  {
+    "text": "Using a thread pool executor may introduce additional complexity.",
+    "files": [
+      "backend/async_ops.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "backend/async_ops.py",
+    "rationale": "To improve responsiveness and maintainability of the event loop.",
+    "exchanged": "Simplified code and easier debugging.",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "tradeoff"
+  },
+  {
+    "text": "The use of a separate cache entry class (CacheEntry) may introduce additional overhead.",
+    "files": [
+      "backend/cache.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "backend/cache.py",
+    "rationale": "To improve code organization and maintainability.",
+    "exchanged": "Simplified cache entry management within the TTLCache class.",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "tradeoff"
+  },
+  {
+    "text": "Implementing request timeout protection using asyncio.wait_for requires additional code and complexity.",
+    "files": [
+      "backend/timeout.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "backend/timeout.py",
+    "rationale": "Provides a simple and efficient way to enforce timeouts.",
+    "exchanged": "Simplified code and reduced complexity.",
+    "_quality": 0.83,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "tradeoff"
+  },
+  {
+    "text": "Trade-off between logo caching and manual logo generation.",
+    "files": [
+      "init_logos.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "init_logos.py",
+    "rationale": "Pre-caching logos to improve application startup time.",
+    "exchanged": "Efficiency and accuracy for manual logo generation.",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "tradeoff"
+  },
+  {
+    "text": "The system prioritizes user experience over system resource usage.",
+    "files": [
+      "static/js/app.js"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "static/js/app.js",
+    "rationale": "The system's primary goal is to provide a user-friendly experience.",
+    "exchanged": "System resource efficiency",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:08:59.354379+00:00",
+    "_kind": "tradeoff"
+  }
+]

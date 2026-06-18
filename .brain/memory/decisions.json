@@ -1,0 +1,156 @@
+[
+  {
+    "text": "Rebrand all references from Maneesh-Relanto to maneesh-kumar-thakur.",
+    "files": [
+      "all"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "commit history",
+    "rationale": "Update branding to reflect the correct username.",
+    "rejected_alternative": "No alternative considered.",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "decision"
+  },
+  {
+    "text": "Use FastAPI as the web framework.",
+    "files": [
+      "README.md"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "",
+    "rationale": "High-performance and ease of use.",
+    "rejected_alternative": "Flask or Django.",
+    "_quality": 0.83,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "decision"
+  },
+  {
+    "text": "Implement 1-second TTL caching for process collection.",
+    "files": [
+      "README.md"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "",
+    "rationale": "Performance optimization.",
+    "rejected_alternative": "No caching.",
+    "_quality": 0.83,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "decision"
+  },
+  {
+    "text": "Use Python virtual environment",
+    "files": [
+      ".venv/"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "STRUCTURE.md",
+    "rationale": "To isolate project dependencies",
+    "rejected_alternative": "Global Python environment",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "decision"
+  },
+  {
+    "text": "The application will use the SimpleIcons CDN for logo sources.",
+    "files": [
+      "app_detector.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "app_detector.py",
+    "rationale": "To ensure reliable and high-quality logo sources.",
+    "rejected_alternative": "Using a custom logo source or a different CDN.",
+    "_quality": 0.83,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "decision"
+  },
+  {
+    "text": "Use a thread pool executor for CPU-bound and I/O operations.",
+    "files": [
+      "backend/async_ops.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "backend/async_ops.py",
+    "rationale": "To avoid blocking the event loop and improve responsiveness.",
+    "rejected_alternative": "Using a single-threaded executor or blocking the event loop.",
+    "_quality": 0.83,
+    "_captured_at": "2026-06-18T19:05:54.113666+00:00",
+    "_kind": "decision"
+  },
+  {
+    "text": "Use a separate cache entry class (CacheEntry) to track expiration.",
+    "files": [
+      "backend/cache.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "backend/cache.py",
+    "rationale": "To decouple cache entry management from the TTLCache class.",
+    "rejected_alternative": "Embed expiration tracking directly within the TTLCache class.",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "decision"
+  },
+  {
+    "text": "Implement a get_or_compute method to handle cache misses.",
+    "files": [
+      "backend/cache.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "backend/cache.py",
+    "rationale": "To provide a convenient way to compute values when they are not cached.",
+    "rejected_alternative": "Only provide a get method and require users to manually compute values on cache misses.",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "decision"
+  },
+  {
+    "text": "Use asyncio.wait_for to enforce request timeouts.",
+    "files": [
+      "backend/timeout.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "backend/timeout.py",
+    "rationale": "Provides a simple and efficient way to enforce timeouts.",
+    "rejected_alternative": "Manual timeout handling using threads or processes.",
+    "_quality": 0.83,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "decision"
+  },
+  {
+    "text": "Use the `build_app_icons_dict` function to generate logos.",
+    "files": [
+      "init_logos.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "init_logos.py",
+    "rationale": "This function is likely more efficient and accurate than manual logo generation.",
+    "rejected_alternative": "Manual logo generation.",
+    "_quality": 0.83,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "decision"
+  },
+  {
+    "text": "Use pip to install dependencies",
+    "files": [
+      "quickstart.sh"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "quickstart.sh",
+    "rationale": "pip is the recommended package manager for Python",
+    "rejected_alternative": "Use apt-get or yum to install dependencies",
+    "_quality": 0.71,
+    "_captured_at": "2026-06-18T19:08:22.532299+00:00",
+    "_kind": "decision"
+  }
+]
