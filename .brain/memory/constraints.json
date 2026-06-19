@@ -1,0 +1,16 @@
+[
+  {
+    "text": "The script must exit if Python or pip is not found.",
+    "files": [
+      "quickstart.sh"
+    ],
+    "confidence": 0.0,
+    "source": "inferred",
+    "source_file": "quickstart.sh",
+    "rationale": "This ensures that the necessary environment is set up before proceeding with installation and initialization.",
+    "severity": "high",
+    "_quality": 0.66,
+    "_captured_at": "2026-06-19T11:10:20.548123+00:00",
+    "_kind": "constraint"
+  }
+]
