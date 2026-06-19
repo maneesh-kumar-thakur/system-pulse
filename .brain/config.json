@@ -1,0 +1,13 @@
+{
+  "llm": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "api_key": "",
+    "base_url": ""
+  },
+  "python_executable": "C:\\Users\\Maneesh\\pipx\\venvs\\project-brain\\Scripts\\python.exe",
+  "extraction": {
+    "confidence_threshold": 0.65,
+    "max_diff_lines_per_file": 200
+  }
+}
