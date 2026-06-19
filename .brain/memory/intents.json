@@ -1,0 +1,16 @@
+[
+  {
+    "text": "To pre-cache application logos for improved performance during runtime.",
+    "files": [
+      "init_logos.py"
+    ],
+    "confidence": 1.0,
+    "source": "inferred",
+    "source_file": "init_logos.py",
+    "rationale": "",
+    "feature": "Logo initialization and caching",
+    "_quality": 0.56,
+    "_captured_at": "2026-06-19T11:10:20.548123+00:00",
+    "_kind": "intent"
+  }
+]
